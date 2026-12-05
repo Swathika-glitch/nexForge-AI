@@ -39,3 +39,9 @@ nexForgeAI helps developers discover their next big project based on their skill
 | Dataset | Custom `projects.csv` |
 | Language | Python 3.x |
 
+
+## Getting Started
+
+1. Install the required dependencies:
+   ```bash
+   pip install streamlit scikit-learn pandas
